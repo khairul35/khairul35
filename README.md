@@ -178,6 +178,18 @@ Court booking system for sports venues: slots, payments and admin dashboard.
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
+---
+
 <div align="center">
 
 ### 🤝 Let's build something great together
