@@ -4,12 +4,12 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&multiline=false&width=640&height=45&lines=Building+products+end-to-end+%F0%9F%9A%80;Vue+%E2%80%A2+React+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;FinTech+%26+HealthCare+systems+%F0%9F%92%B3%F0%9F%A9%BA;From+idea+%E2%86%92+architecture+%E2%86%92+production" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&multiline=false&width=640&height=45&lines=Building+products+end-to-end+%F0%9F%9A%80;7%2B+years+shipping+software+since+2019;Vue+%E2%80%A2+React+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;FinTech+%26+HealthCare+systems+%F0%9F%92%B3%F0%9F%A9%BA;From+idea+%E2%86%92+architecture+%E2%86%92+production" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://linkedin.com/in/khairul-habib"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://fb.com/khairul.habib.18"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a> <a href="https://github.com/khairul35?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a> <img src="https://komarev.com/ghpvc/?username=khairul35&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://linkedin.com/in/khairul-habib"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://fb.com/khairul.habib.18"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a> <img src="https://img.shields.io/badge/Experience-7%2B_years_%E2%80%A2_since_2019-36BCF7?style=for-the-badge&logo=codersrank&logoColor=white" alt="Experience"/> <a href="https://github.com/khairul35?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a> <img src="https://komarev.com/ghpvc/?username=khairul35&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -21,7 +21,8 @@
 const khairul = {
   role:        "Full Stack Engineer",
   basedIn:     "Kuala Lumpur, Malaysia 🇲🇾",
-  experience:  "5+ years — HR Tech, Operations Tech, FinTech, HealthCare",
+  since:       2019,
+  experience:  "7+ years — HR Tech, Operations Tech, FinTech, HealthCare",
   focus:       ["SaaS platforms", "Booking & payments", "Dashboards", "APIs"],
   stack: {
     frontend:  ["Vue 3", "React", "Next.js", "TypeScript", "Tailwind"],
