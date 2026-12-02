@@ -1,26 +1,186 @@
-<h1 align="center">Hi 👋, I'm Khairul</h1>
-<h3 align="center">A passionate full stack developer from Kuala Lumpur</h3>
+<!-- ============ HEADER ============ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Khairul%20Habib&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Kuala%20Lumpur%2C%20Malaysia&descAlignY=58&descSize=18" width="100%" alt="header" />
 
 <div align="center">
-<p>🔭 I’m currently working in **FinTech & Health Care**</p>
-<p>🌱 I’m currently learning **every new technology**</p>
-<p>👯 I’m looking to collaborate on **Open Source Project**</p>
-<p>🤝 I was working with HR Tech and Operation Tech **for 5 Years**</p>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&multiline=false&width=640&height=45&lines=Building+products+end-to-end+%F0%9F%9A%80;Vue+%E2%80%A2+React+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;FinTech+%26+HealthCare+systems+%F0%9F%92%B3%F0%9F%A9%BA;From+idea+%E2%86%92+architecture+%E2%86%92+production" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/khairul-habib"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://fb.com/khairul.habib.18"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a> <a href="https://github.com/khairul35?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a> <img src="https://komarev.com/ghpvc/?username=khairul35&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </div>
 
-<br /><br /> <br />
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/khairul-habib" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khairul-habib" height="30" width="40" /></a>
-<a href="https://fb.com/khairul.habib.18" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="khairul.habib.18" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left" style="padding-bottom"50px">
-  <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.cockroachlabs.com/product/cockroachdb/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/cockroachdb.svg" alt="cockroachdb" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## 👨‍💻 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khairul35&show_icons=true&locale=en&layout=compact" alt="khairul35" /></p>
+```ts
+const khairul = {
+  role:        "Full Stack Engineer",
+  basedIn:     "Kuala Lumpur, Malaysia 🇲🇾",
+  experience:  "5+ years — HR Tech, Operations Tech, FinTech, HealthCare",
+  focus:       ["SaaS platforms", "Booking & payments", "Dashboards", "APIs"],
+  stack: {
+    frontend:  ["Vue 3", "React", "Next.js", "TypeScript", "Tailwind"],
+    backend:   ["NestJS", "Node.js", "Express", "Spring", "Rails"],
+    data:      ["PostgreSQL", "MySQL", "MSSQL", "Oracle"],
+    devops:    ["Docker", "GCP", "Linux", "CI/CD"],
+  },
+  openTo:      "Open-source collaboration & interesting products",
+};
+```
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=khairul35&" alt="khairul35" /></p>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khairul35" alt="khairul35" /></a> </p>
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,js,html,css,tailwind,redux,vite&perline=10" alt="Frontend" />
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,java,spring,php,ruby,rails&perline=10" alt="Backend" />
+
+**Database & Cloud**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,gcp,linux,git,github,githubactions&perline=10" alt="Data & DevOps" />
+
+**Testing & Design**
+<br/>
+<img src="https://skillicons.dev/icons?i=jest,webpack,babel,postman,figma,ps,xd&perline=10" alt="Testing & Design" />
+
+</div>
+
+---
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ Santap
+QR table ordering for Malaysian restaurants: menu, cart, kitchen view and payments.
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 Tempah
+Rental & booking marketplace with real availability, escrow payments, packages and QR guest passes.
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SEO](https://img.shields.io/badge/SEO-ready-FF6F00?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐝 Tiddlybee
+Management platform for taska & tadika: enrolment, child development records and schedules.
+
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏸 Laman Bermain
+Court booking system for sports venues: slots, payments and admin dashboard.
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 Open-source & public projects (click to expand)</b></summary>
+<br/>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Project Kumpau**](https://github.com/khairul35/Project-Kumpau) | Community app for anglers to share fishing spots & techniques | TypeScript |
+| [**e-Approval**](https://github.com/khairul35/e-approval-front-end) | PoC: Xero purchase-order approval workflow, incl. updating POs after export | Vue · Node |
+| [**Account System Backend**](https://github.com/khairul35/account-system-backend) | Accounting API with NestJS, MySQL & TypeORM | NestJS |
+| [**Merchant Dashboard**](https://github.com/khairul35/merchant-dashboard) | Merchant & wallet dashboard for a FinTech product | TypeScript |
+| [**Node.js Emailing**](https://github.com/khairul35/nodejs-emailing) | Transactional emailing backend | Node.js |
+| [**Wedding Invitation**](https://github.com/khairul35/Wedding-Invitation) | My own custom wedding invitation site 💍 | Vue |
+| [**Portfolio**](https://github.com/khairul35/portfolio) | Personal portfolio website | HTML |
+
+</details>
+
+<details>
+<summary><b>💼 Experience highlights (click to expand)</b></summary>
+<br/>
+
+- 💳 **FinTech** — merchant dashboards, wallet flows, on-chain payment API integrations
+- 🩺 **HealthCare** — patient-facing and operational systems
+- 👥 **HR Tech** — 5 years building HR & operations platforms used daily by businesses
+- 🧾 **ERP integrations** — Xero purchase-order sync and approval workflows
+- 🏗️ **Product builds** — SaaS for F&B, rentals, sports venues and childcare, from schema to deployment
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khairul35&theme=tokyonight" alt="Profile details" />
+
+<br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khairul35&theme=tokyonight" alt="Repos per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khairul35&theme=tokyonight" alt="Most commit language" />
+
+<br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khairul35&theme=tokyonight" alt="GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khairul35&theme=tokyonight&utcOffset=8" alt="Productive time" />
+
+<br/>
+
+<img height="165" src="https://streak-stats.demolab.com?user=khairul35&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/khairul35/khairul35/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's build something great together
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Open+to+collaboration+on+open-source+projects;Always+learning+the+next+new+thing+%F0%9F%8C%B1" alt="Footer typing" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
