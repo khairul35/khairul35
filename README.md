@@ -64,6 +64,20 @@ const khairul = {
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 📄 [Lipat](https://lipat.solvelutionlabs.com) · Edit PDF without uploading &nbsp;<a href="https://lipat.solvelutionlabs.com"><img src="https://img.shields.io/badge/LIVE-lipat.solvelutionlabs.com-22C55E?style=flat-square" alt="Live"/></a>
+A privacy-first PDF toolkit that runs **entirely in the browser**: merge, split, compress, sign, fill forms, convert images, OCR, protect/unlock with AES-256 and more. Files never leave your device. Installable PWA that works offline, bilingual (BM / EN) and SEO pre-rendered, with pay-per-download Pro features.
+
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🍽️ Santap
@@ -134,7 +148,7 @@ Court booking system for sports venues: slots, payments and admin dashboard.
 - 🩺 **HealthCare** — patient-facing and operational systems
 - 👥 **HR Tech** — 5 years building HR & operations platforms used daily by businesses
 - 🧾 **ERP integrations** — Xero purchase-order sync and approval workflows
-- 🏗️ **Product builds** — SaaS for F&B, rentals, sports venues and childcare, from schema to deployment
+- 🏗️ **Product builds** — SaaS for F&B, rentals, sports venues, childcare and document tools, from schema to deployment
 
 </details>
 
